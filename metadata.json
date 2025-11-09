@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LangPro: AI Language Coach",
+  "description": "An advanced language learning application designed to improve English vocabulary, grammar, and communication skills. It features interactive quizzes, flashcards, grammar lessons, and an AI-powered practice tool to enhance the learning experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
